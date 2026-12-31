@@ -161,3 +161,45 @@ The project supports:
    ├── Power BI dashboard (.pbix)
    ├── Dashboard screenshots
    └── Project documentation
+
+ForgeFlow-360-Manufacturing-Supply-Chain-Intelligence/
+│
+├── README.md
+│
+├── data/
+│   └── ForgeFlow_360_Continuous_Stock.csv
+│
+├── sql/
+│   ├── dbo_ForgeFlow_360_Supply_Chain.sql
+│   └── key_queries.sql
+│
+├── powerbi/
+│   └── ForgeFlow_360_Manufacturing_Supply_Chain_Intelligence.pbix
+│
+└── screenshots/
+    ├── 1.png
+    ├── 2.png
+    └── 3.png
+
+ForgeFlow-360-Manufacturing-Supply-Chain-Intelligence/
+│
+├── README.md
+│
+├── data/
+│   └── ForgeFlow_360_Continuous_Stock.csv
+│
+├── sql/
+│   ├── dbo_ForgeFlow_360_Supply_Chain.sql
+│   └── key_queries.sql
+│
+├── powerbi/
+│   └── ForgeFlow_360_Manufacturing_Supply_Chain_Intelligence.pbix
+│
+└── screenshots/
+    ├── 1.png
+    ├── 2.png
+    └── 3.png
+
+
+
+
